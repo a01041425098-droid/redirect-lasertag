@@ -1,0 +1,3 @@
+# 레이저태그.com → https://lasertag.kr/ 리다이렉트 전용
+User-agent: *
+Allow: /
